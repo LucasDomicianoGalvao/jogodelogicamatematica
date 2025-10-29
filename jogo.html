@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O Enigma da Pirâmide - Jogo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game-container">
+    <h1>O Enigma da Pirâmide</h1>
+    <p>Resolva os enigmas matemáticos e avance pelas câmaras do faraó!</p>
+
+    <!-- Área das perguntas -->
+    <div id="question"></div>
+
+    <!-- Área das opções -->
+    <div id="answers"></div>
+  </div>
+
+  <!-- Tela de vitória -->
+  <div id="win-screen" class="hidden">
+    <h2>🎉 Parabéns! Você encontrou o tesouro do Faraó!</h2>
+    <img src="img/baudotesouro.png" alt="Baú do Tesouro">
+    <br>
+    <button id="restart-btn">Jogar Novamente</button>
+  </div>
+
+  <!-- Script do jogo -->
+  <script src="js/game.js"></script>
+</body>
+</html>

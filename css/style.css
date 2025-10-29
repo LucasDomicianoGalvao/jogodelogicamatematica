@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap');
+
+/* ================================
+   Cursor global
+================================ */
+* {
+    cursor: url('../img/ma-esqueleto.cur'), auto;
+}
+
+/* ================================
+   Fundo e estrutura principal
+================================ */
+body {
+    background-image: url('../img/fundo-piramide.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Cinzel', serif;
+    color: #f0e6d2;
+    margin: 0;
+    padding: 20px 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Container geral do jogo */
+#game-container {
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 25px 5%; /* usa % ao invés de px para responsividade horizontal */
+    border-radius: 15px;
+    border: 3px solid #c0a062;
+    box-shadow: 0 0 25px rgba(255, 196, 0, 0.6);
+    width: 90%;
+    max-width: 600px; /* menor que 800px para celular */
+    box-sizing: border-box; /* garante que padding não quebre o tamanho */
+}
+
+
+/* ================================
+   Títulos e textos
+================================ */
+h1 {
+    color: #ffc400;
+    text-shadow: 2px 2px 6px #000;
+    font-size: clamp(1.5em, 4vw, 2.3em);
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    color: #f5deb3;
+}
+
+h2 {
+    color: #ffc400;
+    text-shadow: 2px 2px 5px #000;
+}
+
+/* ================================
+   Área da pergunta e respostas
+================================ */
+#question-container {
+    margin-top: 20px;
+}
+
+#question {
+     font-size: clamp(1em, 3vw, 1.6em);
+    margin-bottom: 25px;
+    min-height: 60px;
+}
+
+/* Botões de resposta */
+.answer-btn {
+    background-color: #4a3b2a;
+    border: 2px solid #c0a062;
+    color: #f0e6d2;
+    padding: 12px;
+    font-size: 1em;
+    font-family: 'Cinzel', serif;
+    border-radius: 10px;
+    transition: background-color 0.3s, transform 0.2s;
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    max-width: 400px;
+}
+
+.answer-btn:hover {
+    background-color: #6d563e;
+    transform: scale(1.05);
+}
+
+/* Overlay de fundo */
+#bg-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    transition: opacity 0.5s ease-in-out;
+    z-index: -1;
+}
+
+/* ================================
+   Tela de vitória
+================================ */
+#win-screen {
+    background-color: rgba(0, 0, 0, 0.8);
+    border: 3px solid #c0a062;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 196, 0, 0.6);
+    padding: 30px;
+    max-width: 600px;
+    text-align: center;
+}
+
+#win-screen h2 {
+    color: #ffdf7f;
+    text-shadow: 2px 2px 6px #000;
+}
+
+#win-screen img {
+    width: 200px;
+    margin: 20px 0;
+    animation: pulse 1.5s infinite alternate;
+    background: transparent !important;
+    border: none;
+    box-shadow: none;
+    display: inline-block;
+}
+
+/* Animação leve no baú */
+@keyframes pulse {
+    from { transform: scale(1); opacity: 1; }
+    to { transform: scale(1.05); opacity: 0.9; }
+}
+
+/* ================================
+   Botões de reinício e ação
+================================ */
+#restart-btn {
+    background-color: #c0a062;
+    color: #2b2014;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 8px;
+    margin-top: 20px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#restart-btn:hover {
+    background-color: #ffdf9e;
+    transform: scale(1.05);
+}
+
+/* ================================
+   Feedback visual (acerto/erro)
+================================ */
+.correct {
+    color: #90ee90;
+    text-shadow: 0 0 8px #32cd32;
+}
+
+.incorrect {
+    color: #ff6347;
+    text-shadow: 0 0 8px #ff4500;
+}
+
+/* ================================
+   Utilitários
+================================ */
+.hidden {
+    display: none;
+}
+
+/* ================================
+   Animação geral
+================================ */
+@keyframes descend {
+    from { top: -100%; }
+    to { top: 0; }
+}
+
+@media (max-width: 480px) {
+    #game-container {
+        padding: 20px 10px;
+    }
+
+    .answer-btn {
+        font-size: 0.9em;
+        padding: 10px;
+    }
+
+    #win-screen img {
+        width: 150px;
+    }
+}
+body {
+    background-size: cover;
+    background-position: top center;
+}
+
+
